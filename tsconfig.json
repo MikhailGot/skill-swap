@@ -1,0 +1,17 @@
+{
+  "files": [],
+  "compilerOptions": {
+	"resolveJsonModule": true,
+    "esModuleInterop": true,
+    "moduleResolution": "node",
+    "types": ["jest", "@testing-library/jest-dom"],
+	"paths": {
+	  "@pages": ["src/pages"],
+      "@widgets": ["src/widgets"]
+	}
+  },
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}
